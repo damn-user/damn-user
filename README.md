@@ -12,9 +12,9 @@
 
 #### Core Stack
 
-* **ML & Simulations:** `PyTorch` · `NumPy` · `Custom Physics`
-* **Backend & Bots:** `Python` · `FastAPI` · `Aiogram` · `PostgreSQL`
-* **Web & Scripting:** `JavaScript` · `HTML/CSS`
+* **Deep Learning & Math:** `PyTorch` · `NumPy` · `Neuroevolution` · `Custom Simulations`
+* **Backend & Automation:** `Python` · `FastAPI` · `PostgreSQL` · `Aiogram` · `Telethon`
+* **Frontend:** `JavaScript` · `HTML5 / CSS3`
 
 ---
 
